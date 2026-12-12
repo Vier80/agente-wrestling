@@ -27,4 +27,4 @@
 # https://uww.org/events/senior-european-championships?competition=1f008908-3e09-6f26-8637-b933e01aeb53&age=senior&style=fs&weight=1f008908-417e-63fa-a1d4-f5bb63a3fbc0; Campionati continentali 
 # https://uww.org/events/senior-pan-american-championships?competition=1f014ff7-fcee-6232-9b2c-abd3214a4ab9&age=senior&style=fs&weight=1f014ff8-028c-6554-bad2-31b9fa34ee57; Campionati continentali
 # https://uww.org/events/senior-pan-american-championships-0?competition=1f1495fa-6001-6b66-90f1-6182bd34a9f8&age=senior&style=fs&weight=1f1495fa-68ca-6c7a-aa96-d309c6389d69; Campionati continentali
-https://uww.org/events/senior-pan-american-championships?competition=1f014ff7-fcee-6232-9b2c-abd3214a4ab9&age=senior&style=fs&weight=1f014ff8-00ae-6908-8d9f-e7f71e2242a6; Campionati Continentali
+https://uww.org/events/senior-pan-american-championships?competition=1f014ff7-fcee-6232-9b2c-abd3214a4ab9&age=senior&style=fs&weight=1f014ff8-00ae-6908-8d9f-e7f71e2242a6; Campionati continentali
