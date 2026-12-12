@@ -22,3 +22,4 @@ https://uww.org/events/ulaanbaatar-open-0?competition=1f15514a-08e2-6f2c-985d-8b
 https://uww.org/events/polyak-imre-varga-janos-kozma-istvan-memorial?competition=1f17509b-9c28-68de-a4ac-db14a3d1319e&age=senior&style=fs&weight=1f17509b-9f56-6e84-8a8c-cf9c5cc7443f ; Ranking Series
 https://uww.org/events/asian-games-1?competition=1f1bb100-4ba8-6836-83c9-211373239b43&age=senior&style=fs&weight=1f1bba57-f836-6cf0-b203-5916001c59ed ; Giochi continentali
 https://uww.org/events/senior-world-championships-0?competition=1f1c4677-4601-6b96-8f79-6dbeaeefb0e8&age=senior&style=fs&weight=1f1c4677-4b74-6ede-91b5-af6c1dd9c347 ; Mondiali
+https://uww.org/events/senior-world-championships?competition=1f08268e-491a-65de-838f-a128c968fa00&age=senior&style=gr&weight=1f08268e-5904-67a6-b1b3-f35bd357fa5e
